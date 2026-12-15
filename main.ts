@@ -15,3 +15,4 @@ if (entry.trim().length < 1 || entry.length > 280) {
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry + "\n", "utf8");
 console.log(entry);
+console.log(`(${entry.length}/280 chars)`);
